@@ -1,0 +1,28 @@
+200 0.498066654611
+1000 0.514529247769
+400 0.507763317577
+1800 0.516817528408
+1200 0.515363763473
+600 0.511387209725
+800 0.513318463688
+table.py 3..800 PASS -> part1.csv
+1400 0.515975965336
+2000 0.517120165653
+1600 0.516445417745
+table.py 801..1600 PASS -> part2.csv
+2600 0.517765150261
+2200 0.517371413106
+2400 0.517583534501
+table.py 1601..2400 PASS -> part3.csv
+2800 0.517922502663
+3000 0.518060226591
+3200 0.518181837931
+table.py 2401..3200 PASS -> part4.csv
+regenerated table identical
+1. exact integer+Decimal k=3..400 both columns: PASS
+2. direct product-form sampled k=401..3200: PASS
+3a. D enumeration n<=12: PASS
+3b. lopsidependency inequality, 200 random non-neighbour sets: PASS
+4. iamtxena L+1 (23 rows) and classical samples: PASS
+5. ratios/gain/monotonicity/negative controls: PASS
+ALL CHECKS PASS
